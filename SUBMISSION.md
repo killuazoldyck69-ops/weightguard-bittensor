@@ -20,7 +20,7 @@ A validator's weight vector decides who gets paid, yet validators typically eyeb
 - `fix`: cap any UID's share and redistribute excess pro-rata (water-filling), output in exact `set_weights` shape
 - `simulate`: reward split for a pool (e.g. TAO per tempo)
 - Inputs: `{"uids","weights"}`, `{uid:weight}`, list-of-objects JSON, CSV, stdin. Outputs: text, JSON, Markdown (PR-comment ready). `--strict` exits 1 on warnings for CI.
-- 7 tests, GitHub Actions CI, MIT license, examples included.
+- 7 tests, CI-ready (--strict exit codes, yaml in README), MIT license, examples included.
 
 ## Judge instructions (2 minutes)
 ```
