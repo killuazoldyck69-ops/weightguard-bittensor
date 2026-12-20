@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "weightguard-bittensor"
+version = "0.1.0"
+description = "Pre-flight checks for Bittensor validator weight vectors"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+weightguard = "weightguard.cli:main"
+[tool.setuptools]
+packages = ["weightguard"]

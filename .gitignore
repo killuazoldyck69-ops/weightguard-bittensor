@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+demo/slides/
+demo/list.txt
